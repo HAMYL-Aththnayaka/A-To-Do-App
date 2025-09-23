@@ -1,4 +1,4 @@
-# 📝 Simple Flutter To-Do App
+# 📝 Simple Flutter To-Do App ©
 
 A clean and minimal **To-Do list application** built with Flutter.  
 This app is designed to help you keep track of your tasks in a simple and intuitive way.
